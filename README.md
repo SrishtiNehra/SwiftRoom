@@ -31,7 +31,7 @@ To get started with SwiftRoom Allocator, follow these steps:
 
 1. Clone the Repository: Clone the repository to your local machine.
 
-git clone https://github.com/umeshyadav7988/swiftroom-allocator.git
+git clone https://github.com/SrishtiNehra/SwiftRoom.git
 
 2. Install Dependencies: Navigate to the project directory and install the necessary dependencies for both frontend and backend.
 cd swiftroom-allocator
